@@ -30,7 +30,6 @@ public class PizzaConsoleUi implements PizzaUi {
     @Override
     public void printMenu(List<Pizza> menu) {
         System.out.println(menu);
-        ;
     }
 
     @Override
